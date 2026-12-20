@@ -30,9 +30,14 @@ Where hd(n) is ideal impulse response.
 5.	Plot magnitude & phase
 
 # MATLAB CODE :
+<img width="1414" height="1600" alt="image" src="https://github.com/user-attachments/assets/ff06cef2-1489-4b47-b34a-471e9fc7b079" />
+<img width="1201" height="1600" alt="image" src="https://github.com/user-attachments/assets/fa943207-5ff4-4a5b-ae4f-f5830fee8a65" />
 
 # OUTPUT GRAPH :
+<img width="1600" height="1185" alt="image" src="https://github.com/user-attachments/assets/be170e62-ea47-4f94-8d76-676de114c177" />
 
 # RESULT :
+<img width="1600" height="563" alt="image" src="https://github.com/user-attachments/assets/c49d9987-fe0d-46dc-a8e8-b277f6ef8268" />
+
 The FIR filter was designed using Hamming window .
 
